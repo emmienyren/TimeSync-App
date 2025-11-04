@@ -1,0 +1,10 @@
+{"timers": [
+    {
+        "initialTime": 10,
+        "name": "Study"
+    },
+    {
+        "initialTime": 5,
+        "name": "Break"
+    }
+]}
